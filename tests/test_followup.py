@@ -180,6 +180,6 @@ async def test_run_followup_local_prints(capsys, monkeypatch):
 
 @pytest.mark.asyncio
 async def test_responder_mock_when_no_key(monkeypatch):
-    monkeypatch.setattr(settings, "ANTHROPIC_API_KEY", "")
+    monkeypatch.setattr(settings, "GEMINI_API_KEY", "")
     out = await responder.answer("질문", "diff")
     assert "MOCK" in out
